@@ -1,0 +1,21 @@
+# Dataset - ignore all except result CSVs
+Dataset/*
+!Dataset/all_model_results.csv
+!Dataset/sensitivity_results.csv
+!Dataset/ablation_results.csv
+!Dataset/sklearn_results.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
